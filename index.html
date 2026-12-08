@@ -1,0 +1,915 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier de Nail — студия маникюра · Москва</title>
+  <meta name="description" content="Atelier de Nail — премиальная студия маникюра в Москве. Безупречное покрытие, стерильность 100%, материалы премиум-класса. Онлайн-запись за 30 секунд.">
+  <meta name="theme-color" content="#FAF8F5">
+
+  <!-- Иконка вкладки: замените на свой favicon.ico при желании -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FAF8F5'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23C89D84' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+
+  <!-- Шрифты Google Fonts: Cormorant Garamond (заголовки) + Manrope (текст). Поддержка кириллицы включена -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<!-- =========================================================
+     ШАПКА
+     ========================================================= -->
+<header class="header" id="header">
+  <!-- Тонкая бегущая строка с ключевыми обещаниями студии -->
+  <div class="ticker">
+    <p class="sr-only">Гарантия на покрытие 10 дней. Стерилизация по СанПиН — крафт-пакет вскрывается при вас. Скидка 10% на первый визит.</p>
+    <div class="ticker__track" aria-hidden="true">
+      <div class="ticker__group">
+        <span>Гарантия на покрытие 10 дней</span>
+        <span class="ticker__dot">✦</span>
+        <span>Стерилизация по СанПиН (крафт-пакет вскрывается при вас)</span>
+        <span class="ticker__dot">✦</span>
+        <span>Скидка 10% на первый визит</span>
+        <span class="ticker__dot">✦</span>
+      </div>
+      <div class="ticker__group">
+        <span>Гарантия на покрытие 10 дней</span>
+        <span class="ticker__dot">✦</span>
+        <span>Стерилизация по СанПиН (крафт-пакет вскрывается при вас)</span>
+        <span class="ticker__dot">✦</span>
+        <span>Скидка 10% на первый визит</span>
+        <span class="ticker__dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container header__inner">
+    <a class="logo" href="#top" aria-label="Atelier de Nail — на главную">
+      <span class="logo__mark" aria-hidden="true">A</span>
+      <span class="logo__text">Atelier <em>de</em> Nail</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#gallery">Галерея</a>
+      <a class="nav__link" href="#price">Прайс</a>
+      <a class="nav__link" href="#reviews">Отзывы</a>
+      <a class="nav__link" href="#contacts">Контакты</a>
+      <button class="btn btn--primary btn--sm nav__cta" type="button" data-open-chat>
+        <span>Записаться</span>
+      </button>
+    </nav>
+
+    <button class="burger" id="burger" type="button"
+            aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- =========================================================
+       HERO
+       ========================================================= -->
+  <section class="hero" id="top">
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__content reveal">
+        <p class="eyebrow">Студия маникюра · Москва, Чистые пруды</p>
+
+        <h1 class="hero__title">Atelier <em>de</em> Nail</h1>
+
+        <p class="hero__lead">
+          Безупречный маникюр с заботой о здоровье ногтей и стерильностью 100%.
+        </p>
+
+        <p class="hero__subtitle">
+          Тихая студия на двоих мастеров, где вместо конвейера — время, тишина и работа
+          с ювелирной точностью. Запись за пару минут, без звонков и переписок.
+        </p>
+
+        <div class="hero__actions">
+          <button class="btn btn--primary" type="button" data-open-chat>
+            <span>Записаться онлайн</span>
+          </button>
+          <a class="btn btn--ghost" href="#gallery">Смотреть работы</a>
+        </div>
+
+        <dl class="hero__stats">
+          <div class="hero__stat">
+            <dt>Опыт</dt>
+            <dd>8 лет</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>Клиентов</dt>
+            <dd>2 400+</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>Стерильность</dt>
+            <dd>100%</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero__media reveal">
+        <!-- Акцентная карточка преимуществ в стиле glassmorphism -->
+        <aside class="hero__card glass" aria-label="Преимущества студии">
+          <h2 class="glass__title">Почему возвращаются</h2>
+          <ul class="features">
+            <li class="features__item">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3z"/><path d="M9 12.2l2.1 2.1L15.2 10"/></svg>
+              </span>
+              <div>
+                <p class="features__name">Стерильность 100%</p>
+                <p class="features__text">Сухожаровой стерилизатор, крафт-пакеты и одноразовые пилки на каждом клиенте.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4L12 3z"/></svg>
+              </span>
+              <div>
+                <p class="features__name">Материалы премиум-класса</p>
+                <p class="features__text">Базы и гели европейских брендов, которые носятся 3–4 недели без сколов.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-4.4-7-9.6A4.4 4.4 0 0112 8a4.4 4.4 0 017 3.4C19 16.6 12 21 12 21z"/></svg>
+              </span>
+              <div>
+                <p class="features__name">Опыт 8+ лет</p>
+                <p class="features__text">Сертификат международных школ, 2 400 довольных клиенток и постоянные обучения.</p>
+              </div>
+            </li>
+            <li class="features__item">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.4"/><path d="M4.6 20c.6-3.6 3.7-5.6 7.4-5.6s6.8 2 7.4 5.6"/></svg>
+              </span>
+              <div>
+                <p class="features__name">Индивидуальный подход</p>
+                <p class="features__text">Подбираем форму и оттенок под вашу руку, а не по каталогу. Без спешки и очередей.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ГАЛЕРЕЯ РАБОТ
+       ========================================================= -->
+  <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Портфолио</p>
+        <h2 class="section__title" id="gallery-title">Галерея работ</h2>
+        <p class="section__lead">
+          Реальные работы мастера — от тихого нюда до многослойного дизайна.
+          Нажмите на работу, чтобы рассмотреть детали.
+        </p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Фильтр работ по категориям" data-stagger>
+        <button class="filter is-active reveal" type="button" data-filter="all" aria-pressed="true">Все работы</button>
+        <button class="filter reveal" type="button" data-filter="nude" aria-pressed="false">Нюдовый минимализм</button>
+        <button class="filter reveal" type="button" data-filter="design" aria-pressed="false">Дизайн и френч</button>
+        <button class="filter reveal" type="button" data-filter="ext" aria-pressed="false">Наращивание</button>
+      </div>
+
+      <div class="works" id="works" data-stagger>
+        <!-- Работы-заглушки: показываются, пока сервер бота недоступен или
+             портфолио в боте пустое. Как только в боте появляются работы,
+             скрипт подменяет их своими карточками (см. renderPortfolio
+             в script.js). Фото лежат в папке img/ проекта. -->
+        <article class="work reveal" data-category="nude">
+          <button class="work__btn" type="button" data-work="w1" aria-label="Открыть работу: Молочный нюд с глянцем">
+            <span class="work__media">
+              <img src="img/work1.jpg"
+                   onerror="this.hidden=true;this.parentElement.classList.add('is-fallback')" alt="Молочный нюд с глянцем — маникюр" loading="lazy" width="800" height="1200">
+            </span>
+            <span class="work__caption">
+              <span class="work__title">Молочный нюд с глянцем</span>
+              <span class="work__tag">Нюдовый минимализм</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="work reveal" data-category="design">
+          <button class="work__btn" type="button" data-work="w2" aria-label="Открыть работу: Тонкий французский френч">
+            <span class="work__media">
+              <img src="img/work2.jpg"
+                   onerror="this.hidden=true;this.parentElement.classList.add('is-fallback')" alt="Тонкий французский френч — маникюр" loading="lazy" width="800" height="1200">
+            </span>
+            <span class="work__caption">
+              <span class="work__title">Тонкий французский френч</span>
+              <span class="work__tag">Дизайн и френч</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="work reveal" data-category="ext">
+          <button class="work__btn" type="button" data-work="w3" aria-label="Открыть работу: Наращивание на формах, миндаль">
+            <span class="work__media">
+              <img src="img/work4.jpg"
+                   onerror="this.hidden=true;this.parentElement.classList.add('is-fallback')" alt="Наращивание на формах, форма миндаль" loading="lazy" width="800" height="1200">
+            </span>
+            <span class="work__caption">
+              <span class="work__title">Наращивание на формах, миндаль</span>
+              <span class="work__tag">Наращивание</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="work reveal" data-category="nude">
+          <button class="work__btn" type="button" data-work="w4" aria-label="Открыть работу: Пудровый нюд с жемчужным блеском">
+            <span class="work__media">
+              <img src="img/work5.jpg"
+                   onerror="this.hidden=true;this.parentElement.classList.add('is-fallback')" alt="Пудровый нюд с жемчужным блеском" loading="lazy" width="800" height="1200">
+            </span>
+            <span class="work__caption">
+              <span class="work__title">Пудровый нюд с жемчужным блеском</span>
+              <span class="work__tag">Нюдовый минимализм</span>
+            </span>
+          </button>
+        </article>
+      </div>
+
+      <!-- Переход в Telegram-бот: на сайте только несколько самых свежих
+           работ, полное портфолио мастер ведёт в боте. Кнопка ведёт в
+           Telegram, поэтому работает и когда сервер бота выключен;
+           пояснение под ней обновляет script.js (updatePortfolioMoreNote). -->
+      <div class="works__more reveal">
+        <a class="btn btn--primary works__more-btn" href="https://t.me/manicure_test_51_bot"
+           target="_blank" rel="noopener" data-cfg="telegram">
+          <span class="works__more-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M21 4.5L2.8 11.1l5.3 1.8 1.9 5.6 2.8-3.6 4.4 3.2z"/>
+              <path d="M8.1 12.9l9.3-6.2-6.6 7.5"/>
+            </svg>
+          </span>
+          Смотреть все работы в Telegram-боте
+        </a>
+        <p class="works__more-note" id="works-more-note">
+          Полное портфолио мастера — в Telegram-боте: там работы с фото и видео.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ДО / ПОСЛЕ
+       ========================================================= -->
+  <section class="section ba-section" id="before-after" aria-labelledby="ba-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Результат</p>
+        <h2 class="section__title" id="ba-title">До и после</h2>
+        <p class="section__lead">
+          Потяните шторку в сторону — мышкой на компьютере или пальцем на телефоне,
+          чтобы сравнить состояние ногтей до визита и результат после.
+        </p>
+      </header>
+
+      <div class="ba" id="ba-slider" style="--ba: 50%">
+        <figure class="ba__frame reveal" aria-label="Сравнение состояния ногтей до и после визита">
+          <img class="ba__img" src="img/work3.jpg"
+               alt="Ухоженные ногти с аккуратным покрытием после маникюра" width="494" height="618"
+               decoding="async"
+               onerror="if(!this.dataset.retry){this.dataset.retry='1';this.src='img/work3.jpg?r='+Date.now();}else{this.hidden=true;this.closest('.ba__frame').classList.add('is-fallback');}">
+          <div class="ba__layer">
+            <img class="ba__img ba__img--before" src="img/work4.jpg"
+                 alt="Состояние ногтей до визита в студию" width="553" height="552"
+                 decoding="async"
+                 onerror="if(!this.dataset.retry){this.dataset.retry='1';this.src='img/work4.jpg?r='+Date.now();}else{this.hidden=true;this.closest('.ba__frame').classList.add('is-fallback');}">
+          </div>
+          <span class="ba__badge ba__badge--before">До</span>
+          <span class="ba__badge ba__badge--after">После</span>
+          <div class="ba__handle" id="ba-handle" role="slider" tabindex="0"
+               aria-label="Сравнить состояние ногтей до и после"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal">
+            <span class="ba__grip" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M9 7l-4 5 4 5M15 7l4 5-4 5"/>
+              </svg>
+            </span>
+          </div>
+        </figure>
+
+        <div class="ba__copy glass reveal">
+          <p class="eyebrow">Забота о пластине</p>
+          <h3 class="ba__title">Не просто «покрасить», а вернуть ногтям здоровый вид</h3>
+          <p class="ba__text">
+            Начинаем с диагностики: смотрим плотность пластины, кутикулу и следы прошлых
+            покрытий. Если ногти ослаблены — предлагаем укрепление или восстановительный
+            уход, а не маскируем проблему плотным слоем геля.
+          </p>
+          <ul class="ba__list">
+            <li>Снимаем старое покрытие без травмирования пластины</li>
+            <li>Выравниваем поверхность и подбираем оттенок под тон кожи</li>
+            <li>Даём рекомендации по домашнему уходу после визита</li>
+          </ul>
+          <button class="btn btn--primary btn--sm ba__cta" type="button" data-open-chat>
+            <span>Хочу такой результат</span>
+          </button>
+          <p class="ba__note">Фотографии демонстрационные — на консультации покажем работы по вашему запросу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       БЕЗОПАСНОСТЬ И СТЕРИЛЬНОСТЬ
+       ========================================================= -->
+  <section class="section safety" id="safety" aria-labelledby="safety-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Стерильность</p>
+        <h2 class="section__title" id="safety-title">Безопасность и стерильность</h2>
+        <p class="section__lead">
+          Каждый инструмент проходит полный цикл обработки по СанПиН. Крафт-пакет
+          со стерильным инструментом вскрываем при вас — до начала работы.
+        </p>
+      </header>
+
+      <div class="safety__grid" data-stagger>
+        <article class="safety-card glass reveal">
+          <span class="safety-card__num">01</span>
+          <span class="safety-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3z"/>
+              <path d="M9 12.2l2.1 2.1L15.2 10"/>
+            </svg>
+          </span>
+          <h3 class="safety-card__title">Дезинфекция</h3>
+          <p class="safety-card__text">
+            Сразу после работы инструменты погружаем в дезинфицирующий раствор
+            с сертификатом — не оставляем «на потом».
+          </p>
+        </article>
+
+        <article class="safety-card glass reveal">
+          <span class="safety-card__num">02</span>
+          <span class="safety-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M3 9c2.2 0 2.2-2.4 4.5-2.4S9.7 9 12 9s2.2-2.4 4.5-2.4S18.7 9 21 9"/>
+              <path d="M3 15c2.2 0 2.2-2.4 4.5-2.4S9.7 15 12 15s2.2-2.4 4.5-2.4S18.7 15 21 15"/>
+            </svg>
+          </span>
+          <h3 class="safety-card__title">УЗ-мойка</h3>
+          <p class="safety-card__text">
+            Ультразвуковая ванна вычищает микропаз и насечки инструмента,
+            куда не достаёт щётка.
+          </p>
+        </article>
+
+        <article class="safety-card glass reveal">
+          <span class="safety-card__num">03</span>
+          <span class="safety-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M12 3c3 4 5 6 5 9a5 5 0 11-10 0c0-3 2-5 5-9z"/>
+              <path d="M12 13.2a1.8 1.8 0 100 3.6 1.8 1.8 0 000-3.6z"/>
+            </svg>
+          </span>
+          <h3 class="safety-card__title">Сухожар 180 °C</h3>
+          <p class="safety-card__text">
+            Стерилизация в крафт-пакете при 180 °C. Пакет вскрывается при вас,
+            прямо за рабочим столом.
+          </p>
+        </article>
+
+        <article class="safety-card glass reveal">
+          <span class="safety-card__num">04</span>
+          <span class="safety-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M12 3l1.8 4.7L19 9.5l-4.4 1.9L12 16l-1.8-4.6L6 9.5l5.2-1.8L12 3z"/>
+              <path d="M18 16.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/>
+            </svg>
+          </span>
+          <h3 class="safety-card__title">Одноразовые расходники</h3>
+          <p class="safety-card__text">
+            Пилки, апельсиновые палочки и салфетки — новые на каждого клиента.
+            Использованные сразу утилизируем.
+          </p>
+        </article>
+      </div>
+
+      <!-- Рабочее место мастера: фото из папки img/ проекта. Скругление и
+           мягкую тень задаёт .safety__shot в style.css. -->
+      <figure class="safety__shot reveal">
+        <img src="img/workspace.jpg" loading="lazy" width="800" height="1199"
+             alt="Рабочее место мастера: стерильный инструмент в крафт-пакетах, ультразвуковая мойка и сухожар"
+             onerror="this.closest('.safety__shot').hidden=true">
+        <figcaption class="safety__shot-caption">
+          Рабочее место мастера: инструмент хранится в крафт-пакетах и вскрывается при вас.
+        </figcaption>
+      </figure>
+
+      <p class="safety__note reveal">
+        Журнал стерилизации открыт для клиентов — покажем записи по первой просьбе.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       КОНСТРУКТОР ОБРАЗА
+       ========================================================= -->
+  <section class="section builder" id="builder" aria-labelledby="builder-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Соберите свой образ</p>
+        <h2 class="section__title" id="builder-title">Конструктор маникюра</h2>
+        <p class="section__lead">
+          Выберите форму и покрытие — покажем ориентировочную стоимость и время визита.
+          Точную сумму мастер подтвердит перед началом работы.
+        </p>
+      </header>
+
+      <div class="builder__box glass reveal">
+        <div class="builder__group">
+          <p class="builder__label">1. Форма ногтей</p>
+          <div class="builder__options" role="group" aria-label="Форма ногтей" data-builder-group="shape">
+            <button class="builder__opt is-active" type="button" data-shape="almond" aria-pressed="true">Миндаль</button>
+            <button class="builder__opt" type="button" data-shape="square" aria-pressed="false">Мягкий квадрат</button>
+            <button class="builder__opt" type="button" data-shape="oval" aria-pressed="false">Овал</button>
+            <button class="builder__opt" type="button" data-shape="ballerina" aria-pressed="false">Балерина</button>
+          </div>
+        </div>
+
+        <div class="builder__group">
+          <p class="builder__label">2. Покрытие</p>
+          <div class="builder__options" role="group" aria-label="Покрытие" data-builder-group="coating">
+            <button class="builder__opt is-active" type="button" data-coating="nude" aria-pressed="true">Нюд</button>
+            <button class="builder__opt" type="button" data-coating="french" aria-pressed="false">Френч</button>
+            <button class="builder__opt" type="button" data-coating="design" aria-pressed="false">Дизайн / втирка</button>
+          </div>
+        </div>
+
+        <div class="builder__summary">
+          <p class="builder__label">Ваш образ</p>
+          <p class="builder__combo" id="builder-combo">Миндаль · Нюд</p>
+          <div class="builder__row">
+            <span>Стоимость</span>
+            <strong id="builder-price">4 500 ₽</strong>
+          </div>
+          <div class="builder__row">
+            <span>Время</span>
+            <strong id="builder-time">2 ч</strong>
+          </div>
+          <p class="builder__hint">
+            Маникюр, покрытие и уход уже включены. Итог зависит от состояния ногтей
+            и выбранной длины.
+          </p>
+          <button class="btn btn--primary builder__cta" id="builder-book" type="button">
+            <span>Записаться с этими параметрами</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ПРАЙС-ЛИСТ
+       ========================================================= -->
+  <section class="section price" id="price" aria-labelledby="price-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Стоимость</p>
+        <h2 class="section__title" id="price-title">Прайс-лист</h2>
+        <p class="section__lead">
+          Прозрачные цены без доплат «за сложность». Время указано с запасом —
+          столько длится визит, включая подготовку.
+        </p>
+      </header>
+
+      <div class="price__box glass reveal">
+        <div class="tabs" role="tablist" aria-label="Категории услуг">
+          <button class="tab is-active" role="tab" type="button" id="tab-manicure"
+                  aria-selected="true" aria-controls="panel-manicure" tabindex="0">Маникюр</button>
+          <button class="tab" role="tab" type="button" id="tab-coating"
+                  aria-selected="false" aria-controls="panel-coating" tabindex="-1">Покрытие гель-лак</button>
+          <button class="tab" role="tab" type="button" id="tab-extension"
+                  aria-selected="false" aria-controls="panel-extension" tabindex="-1">Наращивание</button>
+          <button class="tab" role="tab" type="button" id="tab-care"
+                  aria-selected="false" aria-controls="panel-care" tabindex="-1">Уход и снятие</button>
+        </div>
+
+        <div class="panels">
+          <!-- Маникюр -->
+          <div class="panel" role="tabpanel" id="panel-manicure" aria-labelledby="tab-manicure" tabindex="0">
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Маникюр комбинированный</h3>
+                <p class="price-row__meta">1 час · аппарат + кусачки, обработка кутикулы</p>
+              </div>
+              <p class="price-row__price">2 600 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Маникюр комбинированный">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Маникюр аппаратный</h3>
+                <p class="price-row__meta">50 минут · деликатно, без порезов</p>
+              </div>
+              <p class="price-row__price">2 300 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Маникюр аппаратный">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Экспресс-маникюр</h3>
+                <p class="price-row__meta">30 минут · быстрый уход без покрытия</p>
+              </div>
+              <p class="price-row__price">1 500 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Экспресс-маникюр">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Мужской маникюр</h3>
+                <p class="price-row__meta">40 минут · гигиенический уход</p>
+              </div>
+              <p class="price-row__price">1 900 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Мужской маникюр">Выбрать</button>
+            </div>
+          </div>
+
+          <!-- Покрытие -->
+          <div class="panel" role="tabpanel" id="panel-coating" aria-labelledby="tab-coating" tabindex="0" hidden>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Покрытие гель-лак в один тон</h3>
+                <p class="price-row__meta">1 час · база, цвет, топ с закреплением</p>
+              </div>
+              <p class="price-row__price">1 900 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Покрытие гель-лак в один тон">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Покрытие с укреплением</h3>
+                <p class="price-row__meta">1 час 10 минут · для тонких и слоящихся ногтей</p>
+              </div>
+              <p class="price-row__price">2 300 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Покрытие с укреплением">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Френч / классический дизайн</h3>
+                <p class="price-row__meta">1 час 20 минут · тонкая кисть, ручная роспись</p>
+              </div>
+              <p class="price-row__price">2 700 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Френч / классический дизайн">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Дизайн за один ноготь</h3>
+                <p class="price-row__meta">5 минут · стразы, линии, втирка</p>
+              </div>
+              <p class="price-row__price">150 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Дизайн за один ноготь">Выбрать</button>
+            </div>
+          </div>
+
+          <!-- Наращивание -->
+          <div class="panel" role="tabpanel" id="panel-extension" aria-labelledby="tab-extension" tabindex="0" hidden>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Наращивание на формах</h3>
+                <p class="price-row__meta">2 часа 30 минут · любая длина и форма</p>
+              </div>
+              <p class="price-row__price">4 500 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Наращивание на формах">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Наращивание с покрытием</h3>
+                <p class="price-row__meta">3 часа · модель + цвет + топ</p>
+              </div>
+              <p class="price-row__price">5 200 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Наращивание с покрытием">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Коррекция наращённых ногтей</h3>
+                <p class="price-row__meta">2 часа · обновление базы и оттенка</p>
+              </div>
+              <p class="price-row__price">3 800 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Коррекция наращённых ногтей">Выбрать</button>
+            </div>
+          </div>
+
+          <!-- Уход и снятие -->
+          <div class="panel" role="tabpanel" id="panel-care" aria-labelledby="tab-care" tabindex="0" hidden>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Снятие гель-лака</h3>
+                <p class="price-row__meta">30 минут · без травмирования пластины</p>
+              </div>
+              <p class="price-row__price">700 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Снятие гель-лака">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Снятие + маникюр</h3>
+                <p class="price-row__meta">1 час · полный уход в один визит</p>
+              </div>
+              <p class="price-row__price">2 800 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Снятие + маникюр">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Парафинотерапия рук</h3>
+                <p class="price-row__meta">25 минут · питание и мягкость кожи</p>
+              </div>
+              <p class="price-row__price">1 100 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Парафинотерапия рук">Выбрать</button>
+            </div>
+            <div class="price-row">
+              <div class="price-row__main">
+                <h3 class="price-row__name">Уход-ритуал за кутикулой</h3>
+                <p class="price-row__meta">15 минут · масло, скраб, массаж</p>
+              </div>
+              <p class="price-row__price">600 ₽</p>
+              <button class="btn btn--ghost btn--sm" type="button" data-service="Уход-ритуал за кутикулой">Выбрать</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="price__note">
+          Первый визит — скидка 10% по промокоду <span class="price__promo">ATELIER</span>.
+          Оплата картой или наличными после услуги.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ОТЗЫВЫ
+       ========================================================= -->
+  <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Обратная связь</p>
+        <h2 class="section__title" id="reviews-title">Отзывы клиенток</h2>
+        <p class="section__lead">Средняя оценка 4,9 из 5 — по 186 отзывам за последний год.</p>
+      </header>
+
+      <div class="reviews__grid" data-stagger>
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review__text">«Пришла после неудачного покрытия в другом салоне — ногти слоились. Анна восстановила за пару визитов и объяснила, как ухаживать дома. Сейчас хожу только сюда, покрытие держится 4 недели без единого скола.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">М</span>
+            <span>
+              <span class="review__name">Мария К.</span>
+              <span class="review__meta">Покрытие с укреплением</span>
+            </span>
+          </footer>
+        </article>
+
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review__text">«Впервые не страшно смотреть на инструменты: всё достают из крафт-пакета при тебе. Атмосфера тихая, без спешки и разговоров на два голоса. Вышла с ощущением, что побывала на спа-процедуре, а не в маникюрном.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">Е</span>
+            <span>
+              <span class="review__name">Екатерина В.</span>
+              <span class="review__meta">Маникюр комбинированный</span>
+            </span>
+          </footer>
+        </article>
+
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review__text">«Нужен был аккуратный френч на свадьбу сестры. Показала референс из Pinterest — получилось даже лучше: линия тонкая, оттенок подобрали под платье. Держался две недели отпуска с морем и бассейном.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">А</span>
+            <span>
+              <span class="review__name">Алина Г.</span>
+              <span class="review__meta">Френч / классический дизайн</span>
+            </span>
+          </footer>
+        </article>
+
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 4 из 5">★★★★☆</div>
+          <p class="review__text">«Наращивала ногти впервые и очень волновалась. Анна терпеливо объяснила каждый шаг, форма миндаль получилась идеальной для моей руки. Единственное — записываться лучше за неделю, свободных окон почти нет.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">Д</span>
+            <span>
+              <span class="review__name">Дарья П.</span>
+              <span class="review__meta">Наращивание на формах</span>
+            </span>
+          </footer>
+        </article>
+
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review__text">«Хожу с коллегой по пятницам после работы — удобно, что есть слоты до 21:00 и онлайн-запись без звонков. Цены честные: за полтора года ни разу не назвали сумму больше, чем на сайте.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">О</span>
+            <span>
+              <span class="review__name">Ольга С.</span>
+              <span class="review__meta">Покрытие гель-лак в один тон</span>
+            </span>
+          </footer>
+        </article>
+
+        <article class="review glass reveal">
+          <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review__text">«Снимали покрытие после домашнего «ремонта» — ногти были в плачевном состоянии. Здесь не стали донаращивать лишнего, а предложили уход и парафин. Через месяц пластина как новая. Спасибо за честность.»</p>
+          <footer class="review__author">
+            <span class="review__avatar" aria-hidden="true">И</span>
+            <span>
+              <span class="review__name">Ирина Т.</span>
+              <span class="review__meta">Снятие + маникюр</span>
+            </span>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       КОНТАКТЫ И КАРТА
+       ========================================================= -->
+  <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Как нас найти</p>
+        <h2 class="section__title" id="contacts-title">Контакты</h2>
+      </header>
+
+      <div class="contacts__grid">
+        <div class="contacts__info glass reveal">
+          <div class="contact-block">
+            <p class="contact-block__label">Адрес</p>
+            <!-- Значение берётся из STUDIO_CONFIG.studio.address в script.js -->
+            <p class="contact-block__value" data-cfg="address">г. Москва, ул. Примерная, 12</p>
+            <p class="contact-block__hint" data-cfg="addressHint">Студия 4, 2-й этаж · 5 минут от м. Чистые пруды</p>
+          </div>
+
+          <div class="contact-block">
+            <p class="contact-block__label">График работы</p>
+            <p class="contact-block__value" data-cfg="hours">Пн–Вс, 10:00–21:00</p>
+            <p class="contact-block__hint">Запись — по предварительному бронированию</p>
+          </div>
+
+          <div class="contact-block">
+            <p class="contact-block__label">Связаться</p>
+            <!-- Телефон и соцсети берутся из STUDIO_CONFIG.studio -->
+            <a class="contact-block__link" href="tel:+79991234567" data-cfg="phone">+7 (999) 123-45-67</a>
+          </div>
+
+          <div class="socials">
+            <a class="social" href="https://t.me/manicure_test_51_bot" target="_blank" rel="noopener" data-cfg="telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.6 4.3L2.9 11.5c-.9.3-.9 1.5 0 1.8l4.6 1.6 1.8 5.4c.2.6 1 .8 1.4.3l2.5-2.7 4.5 3.3c.6.4 1.4.1 1.6-.6l3.2-14.9c.2-.9-.7-1.6-1.5-1.4zM9.6 14.4l8.3-5.9-6.6 6.7-.3 3-1.4-3.8z"/></svg>
+              Telegram
+            </a>
+            <a class="social" href="https://wa.me/79991234567" target="_blank" rel="noopener" data-cfg="whatsapp">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.2A9.8 9.8 0 003.4 17L2 22l5.1-1.3A9.8 9.8 0 1012 2.2zm0 17.8a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.2 7.2 0 01-1.3-1.7c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.3-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.8.6.4 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1z"/></svg>
+              WhatsApp
+            </a>
+            <a class="social" href="https://vk.com/manicure_test_51_bot" target="_blank" rel="noopener" data-cfg="vk">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.8 17c-5 0-8-3.4-8.1-9h2.6c.1 4.1 1.9 5.9 3.4 6.2V8h2.4v3.6c1.5-.2 3-1.8 3.5-3.6h2.4a7 7 0 01-3.2 4.5 7.2 7.2 0 013.5 4.5h-2.6c-.5-1.7-1.9-3-3.6-3.2V17h-.3z"/></svg>
+              VK
+            </a>
+          </div>
+
+          <button class="btn btn--primary contacts__cta" type="button" data-open-chat>
+            <span>Записаться онлайн</span>
+          </button>
+        </div>
+
+        <!-- БЛОК КАРТЫ.
+             Вариант 1 (по умолчанию): стилизованная заглушка с кнопкой «Открыть в картах».
+             Вариант 2: вставьте сюда iframe Яндекс.Карт — «Конструктор карт» → «Получить код»:
+             <iframe src="https://yandex.ru/map-widget/v1/?ll=37.63%2C55.76&z=16&text=..." width="100%" height="100%" frameborder="0" style="border:0" allowfullscreen></iframe>
+             Не забудьте заменить адрес в ссылке ниже на реальный. -->
+        <div class="map-card glass reveal">
+          <div class="map-card__canvas" aria-hidden="true">
+            <span class="map-card__pin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-6.5-5.6-6.5-10.3A6.5 6.5 0 0112 4.2a6.5 6.5 0 016.5 6.5C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.7" r="2.4"/></svg>
+            </span>
+          </div>
+          <div class="map-card__body">
+            <p class="map-card__title" data-cfg="name">Atelier de Nail</p>
+            <p class="map-card__text" data-cfg="address">г. Москва, ул. Примерная, 12</p>
+            <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?text=Москва%2C%20улица%20Примерная%2C%2012" target="_blank" rel="noopener" data-cfg="mapsUrl">
+              Открыть в картах
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========================================================
+     ПОДВАЛ
+     ========================================================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="logo__mark" aria-hidden="true">A</span>
+      <span><span class="footer__name" data-cfg="name">Atelier de Nail</span><br><span class="footer__note">Студия маникюра · Москва</span></span>
+    </div>
+    <p class="footer__copy">© Atelier de Nail. Все права защищены.</p>
+    <div class="footer__links">
+      <a href="#gallery">Галерея</a>
+      <a href="#price">Прайс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================================================
+     МОДАЛЬНОЕ ОКНО РАБОТЫ
+     ========================================================= -->
+<div class="modal" id="work-modal" hidden>
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true"
+       aria-labelledby="work-modal-title" aria-describedby="work-modal-desc">
+    <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__media">
+      <img id="work-modal-img" src="" alt="" width="800" height="1000" hidden
+           onerror="this.hidden=true;this.parentElement.classList.add('is-fallback')">
+      <!-- Видео-работы из портфолио бота: показывается вместо фото -->
+      <video id="work-modal-video" class="modal__video" controls playsinline preload="metadata" hidden></video>
+    </div>
+    <div class="modal__body">
+      <p class="eyebrow" id="work-modal-tag"></p>
+      <h3 class="modal__title" id="work-modal-title"></h3>
+      <p class="modal__desc" id="work-modal-desc"></p>
+      <button class="btn btn--primary" type="button" id="work-modal-cta">
+        <span>Хочу такой же дизайн</span>
+      </button>
+      <p class="modal__hint">Мастер подберёт оттенок и форму под вашу руку.</p>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     ЧАТ-ВИДЖЕТ ОНЛАЙН-ЗАПИСИ
+     ========================================================= -->
+<button class="launcher" id="chat-launcher" type="button"
+        aria-label="Открыть онлайн-запись" aria-haspopup="dialog" aria-expanded="false" aria-controls="chat">
+  <span class="launcher__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12.4c0 3.6-3.6 6.5-8 6.5-1 0-2-.1-2.9-.4L4 20l1.2-3.3A6.3 6.3 0 013 12.4C3 8.8 6.6 6 11 6s9 2.8 9 6.4z"/></svg>
+  </span>
+  <span class="launcher__label">Записаться</span>
+</button>
+
+<section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+  <!-- Ручка нижней шторки: только на телефонах (см. блок «Мобильная версия» в style.css).
+       Свайп вниз по ручке закрывает окно записи — см. initSheetGesture в script.js -->
+  <span class="chat__grab" id="chat-grab" aria-hidden="true"></span>
+
+  <header class="chat__head">
+    <div class="chat__head-text">
+      <p class="chat__eyebrow">Онлайн-запись</p>
+      <h2 class="chat__title" id="chat-title" data-cfg="name">Atelier de Nail</h2>
+    </div>
+    <div class="chat__actions">
+      <button class="icon-btn" id="chat-min" type="button" aria-label="Свернуть чат">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12h14"/></svg>
+      </button>
+      <button class="icon-btn" id="chat-close" type="button" aria-label="Закрыть чат">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="chat__feed" id="chat-feed" role="log" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
+
+  <div class="chat__chips" id="chat-chips"></div>
+
+  <form class="chat__form" id="chat-form" autocomplete="off">
+    <label class="sr-only" for="chat-input">Ваше сообщение</label>
+    <input class="chat__input" id="chat-input" type="text" maxlength="300"
+           placeholder="Напишите, когда и на что…">
+    <button class="chat__send" type="submit" aria-label="Отправить сообщение">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4.5 12h14M13 6.5l5.5 5.5L13 17.5"/></svg>
+    </button>
+  </form>
+</section>
+
+<noscript>
+  <p style="padding:16px;text-align:center;font-family:Manrope,sans-serif">
+    Для онлайн-записи включите JavaScript — либо напишите нам в Telegram.
+  </p>
+</noscript>
+
+<script src="script.js"></script>
+</body>
+</html>
+
